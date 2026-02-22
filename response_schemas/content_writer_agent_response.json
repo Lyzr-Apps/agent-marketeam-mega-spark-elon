@@ -1,0 +1,32 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699b29b071d51dbcafd0114c",
+  "description": "Writes SEO-optimized marketing content (blog posts, social media posts, email campaigns) using SEO insights provided by the manager, tailoring tone, structure, and keywords to the selected content type",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "content_type": "string",
+      "title": "string",
+      "meta_description": "string",
+      "content": "string",
+      "keywords_used": ["string"],
+      "seo_score": "number",
+      "word_count": "number",
+      "suggestions": ["string"]
+    }
+  },
+  "example_response": {
+    "result": {
+      "content_type": "sample string",
+      "title": "sample string",
+      "meta_description": "sample string",
+      "content": "sample string",
+      "keywords_used": ["sample string"],
+      "seo_score": 0,
+      "word_count": 0,
+      "suggestions": ["sample string"]
+    }
+  }
+}

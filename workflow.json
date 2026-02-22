@@ -1,0 +1,98 @@
+{
+  "workflow_name": "Marketing Command Center",
+  "description": "Multi-agent marketing system with SEO-optimized content creation, graphic generation, and comprehensive SEO auditing",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_coordinator",
+      "type": "Agent",
+      "label": "Content Coordinator Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699b29c3952ac769d7566f48",
+      "config": {
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "is_manager": true,
+        "managed_agents": [
+          "699b29af9c4e4e1eed115692",
+          "699b29b071d51dbcafd0114c"
+        ]
+      }
+    },
+    {
+      "id": "seo_analysis_agent",
+      "type": "Agent",
+      "label": "SEO Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b29af9c4e4e1eed115692",
+      "config": {
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "is_sub_agent": true
+      }
+    },
+    {
+      "id": "content_writer_agent",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b29b071d51dbcafd0114c",
+      "config": {
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.7,
+        "is_sub_agent": true
+      }
+    },
+    {
+      "id": "graphic_gen_agent",
+      "type": "Agent",
+      "label": "Graphic Generation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b29e30f2baa7d103206dc",
+      "config": {
+        "provider": "google",
+        "model": "gemini-2.5-pro",
+        "temperature": 0.6,
+        "image_output_config": {
+          "model": "dall-e-3"
+        }
+      }
+    },
+    {
+      "id": "seo_audit_agent",
+      "type": "Agent",
+      "label": "SEO Audit Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699b29e40f2baa7d103206de",
+      "config": {
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {"source": "input_node", "target": "content_coordinator"},
+    {"source": "content_coordinator", "target": "seo_analysis_agent"},
+    {"source": "content_coordinator", "target": "content_writer_agent"},
+    {"source": "input_node", "target": "graphic_gen_agent"},
+    {"source": "input_node", "target": "seo_audit_agent"},
+    {"source": "content_coordinator", "target": "output_node"},
+    {"source": "graphic_gen_agent", "target": "output_node"},
+    {"source": "seo_audit_agent", "target": "output_node"}
+  ]
+}

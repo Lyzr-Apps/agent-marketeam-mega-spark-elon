@@ -1,0 +1,70 @@
+{
+  "agent_name": "SEO Analysis Agent",
+  "agent_id": "699b29af9c4e4e1eed115692",
+  "description": "Performs comprehensive SEO research including keyword research, competitor analysis, backlink opportunities, content gap identification, and search intent analysis for the given topic",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "keywords": [
+        {
+          "keyword": "string",
+          "search_volume": "string",
+          "difficulty": "string",
+          "intent": "string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "competitor": "string",
+          "strengths": "string",
+          "weaknesses": "string",
+          "content_strategy": "string"
+        }
+      ],
+      "content_gaps": ["string"],
+      "backlink_opportunities": [
+        {
+          "source": "string",
+          "authority": "string",
+          "relevance": "string"
+        }
+      ],
+      "search_intent": "string",
+      "recommendations": ["string"],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "keywords": [
+        {
+          "keyword": "sample string",
+          "search_volume": "sample string",
+          "difficulty": "sample string",
+          "intent": "sample string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "competitor": "sample string",
+          "strengths": "sample string",
+          "weaknesses": "sample string",
+          "content_strategy": "sample string"
+        }
+      ],
+      "content_gaps": ["sample string"],
+      "backlink_opportunities": [
+        {
+          "source": "sample string",
+          "authority": "sample string",
+          "relevance": "sample string"
+        }
+      ],
+      "search_intent": "sample string",
+      "recommendations": ["sample string"],
+      "summary": "sample string"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "agents": {
+    "seo_analysis_agent": {
+      "agent_id": "699b29af9c4e4e1eed115692",
+      "name": "SEO Analysis Agent",
+      "role": "SEO Research Specialist",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "text",
+      "is_sub_agent": true,
+      "parent_agent": "699b29c3952ac769d7566f48"
+    },
+    "content_writer_agent": {
+      "agent_id": "699b29b071d51dbcafd0114c",
+      "name": "Content Writer Agent",
+      "role": "Marketing Content Writer",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "text",
+      "is_sub_agent": true,
+      "parent_agent": "699b29c3952ac769d7566f48"
+    },
+    "content_coordinator": {
+      "agent_id": "699b29c3952ac769d7566f48",
+      "name": "Content Coordinator",
+      "role": "Marketing Content Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "type": "text",
+      "is_manager": true,
+      "managed_agents": [
+        "699b29af9c4e4e1eed115692",
+        "699b29b071d51dbcafd0114c"
+      ]
+    },
+    "graphic_gen_agent": {
+      "agent_id": "699b29e30f2baa7d103206dc",
+      "name": "Graphic Generation Agent",
+      "role": "Marketing Graphic Designer",
+      "provider": "google",
+      "model": "gemini-2.5-pro",
+      "type": "image",
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    },
+    "seo_audit_agent": {
+      "agent_id": "699b29e40f2baa7d103206de",
+      "name": "SEO Audit Agent",
+      "role": "SEO Audit Specialist",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "type": "text"
+    }
+  },
+  "workflow_id": "marketing_command_center",
+  "total_agents": 5,
+  "created_at": "2026-02-22"
+}

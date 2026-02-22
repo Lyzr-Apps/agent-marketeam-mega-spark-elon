@@ -1,0 +1,130 @@
+{
+  "agent_name": "SEO Audit Agent",
+  "agent_id": "699b29e40f2baa7d103206de",
+  "description": "Performs standalone comprehensive SEO audits including competitor benchmarking, backlink analysis, content gap reports, and keyword opportunity mapping without content generation",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "executive_summary": "string",
+      "keyword_opportunities": [
+        {
+          "keyword": "string",
+          "search_volume": "string",
+          "difficulty": "string",
+          "priority": "string",
+          "estimated_traffic": "string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "name": "string",
+          "domain": "string",
+          "strengths": [
+            "string"
+          ],
+          "weaknesses": [
+            "string"
+          ],
+          "estimated_traffic": "string"
+        }
+      ],
+      "backlink_analysis": {
+        "current_profile": "string",
+        "opportunities": [
+          {
+            "source": "string",
+            "authority": "string",
+            "relevance": "string"
+          }
+        ]
+      },
+      "content_gaps": [
+        {
+          "topic": "string",
+          "priority": "string",
+          "recommended_content_type": "string",
+          "estimated_impact": "string"
+        }
+      ],
+      "technical_issues": [
+        {
+          "issue": "string",
+          "severity": "string",
+          "recommendation": "string"
+        }
+      ],
+      "action_plan": [
+        {
+          "action": "string",
+          "priority": "string",
+          "effort": "string",
+          "impact": "string"
+        }
+      ],
+      "overall_score": "number"
+    }
+  },
+  "example_response": {
+    "result": {
+      "executive_summary": "sample string",
+      "keyword_opportunities": [
+        {
+          "keyword": "sample string",
+          "search_volume": "sample string",
+          "difficulty": "sample string",
+          "priority": "sample string",
+          "estimated_traffic": "sample string"
+        }
+      ],
+      "competitor_analysis": [
+        {
+          "name": "sample string",
+          "domain": "sample string",
+          "strengths": [
+            "sample string"
+          ],
+          "weaknesses": [
+            "sample string"
+          ],
+          "estimated_traffic": "sample string"
+        }
+      ],
+      "backlink_analysis": {
+        "current_profile": "sample string",
+        "opportunities": [
+          {
+            "source": "sample string",
+            "authority": "sample string",
+            "relevance": "sample string"
+          }
+        ]
+      },
+      "content_gaps": [
+        {
+          "topic": "sample string",
+          "priority": "sample string",
+          "recommended_content_type": "sample string",
+          "estimated_impact": "sample string"
+        }
+      ],
+      "technical_issues": [
+        {
+          "issue": "sample string",
+          "severity": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "action_plan": [
+        {
+          "action": "sample string",
+          "priority": "sample string",
+          "effort": "sample string",
+          "impact": "sample string"
+        }
+      ],
+      "overall_score": 0
+    }
+  }
+}

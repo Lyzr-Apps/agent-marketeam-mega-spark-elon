@@ -1,0 +1,74 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "699b29c3952ac769d7566f48",
+  "description": "Coordinates SEO analysis and content writing sub-agents, routes user content brief to SEO agent first, then passes SEO insights to writer, and aggregates final optimized content output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "content_type": "string",
+      "title": "string",
+      "meta_description": "string",
+      "content": "string",
+      "keywords_used": [
+        "string"
+      ],
+      "seo_score": "number",
+      "word_count": "number",
+      "seo_insights": {
+        "top_keywords": [
+          {
+            "keyword": "string",
+            "volume": "string",
+            "difficulty": "string"
+          }
+        ],
+        "competitor_gaps": [
+          "string"
+        ],
+        "search_intent": "string",
+        "backlink_opportunities": [
+          "string"
+        ]
+      },
+      "suggestions": [
+        "string"
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "content_type": "sample string",
+      "title": "sample string",
+      "meta_description": "sample string",
+      "content": "sample string",
+      "keywords_used": [
+        "sample string"
+      ],
+      "seo_score": 0,
+      "word_count": 0,
+      "seo_insights": {
+        "top_keywords": [
+          {
+            "keyword": "sample string",
+            "volume": "sample string",
+            "difficulty": "sample string"
+          }
+        ],
+        "competitor_gaps": [
+          "sample string"
+        ],
+        "search_intent": "sample string",
+        "backlink_opportunities": [
+          "sample string"
+        ]
+      },
+      "suggestions": [
+        "sample string"
+      ],
+      "summary": "sample string"
+    }
+  }
+}
